@@ -1,6 +1,6 @@
 # Django API served by gunicorn. Build from the repository root:
 #   docker compose -f deploy/docker-compose.prod.yml build
-FROM python:3.13-slim
+FROM python:3.15-slim
 
 ENV PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1 PIP_NO_CACHE_DIR=1 \
     PRIVATE_MEDIA_ROOT=/data/private_media STATIC_ROOT=/app/staticfiles
